@@ -1,0 +1,45 @@
+{
+  "oblast": "zakarpat",
+  "cities": [
+    {
+      "id": "svaliava",
+      "title": "Свалява",
+      "streets": [
+        {
+          "id": "holovna",
+          "title": "Головна",
+          "houses": [
+            {
+              "id": "1",
+              "house": "1",
+              "queue": "4-2",
+              "today": [
+                { "from": "00:00", "to": "02:00", "state": "off" },
+                { "from": "02:00", "to": "04:00", "state": "on" },
+                { "from": "04:00", "to": "07:30", "state": "off" },
+                { "from": "07:30", "to": "09:30", "state": "on" },
+                { "from": "09:30", "to": "14:00", "state": "off" },
+                { "from": "14:00", "to": "16:00", "state": "on" },
+                { "from": "16:00", "to": "19:00", "state": "off" },
+                { "from": "19:00", "to": "22:30", "state": "on" },
+                { "from": "22:30", "to": "23:59", "state": "off" }
+              ],
+              "tomorrow": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "queues": {
+    "4-2": [
+      { "from": "00:00", "to": "02:30", "state": "off" },
+      { "from": "02:30", "to": "06:00", "state": "on" },
+      { "from": "06:00", "to": "09:30", "state": "off" },
+      { "from": "09:30", "to": "11:00", "state": "on" },
+      { "from": "11:00", "to": "16:00", "state": "off" },
+      { "from": "16:00", "to": "18:00", "state": "on" },
+      { "from": "18:00", "to": "21:30", "state": "off" }
+    ]
+  }
+}
